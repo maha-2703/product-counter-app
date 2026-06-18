@@ -17,7 +17,7 @@ export default function App() {
     <AppProvider embedded apiKey={apiKey}>
       <ui-nav-menu>
         <a href="/app" rel="home">Home</a>
-        <a href="/app/additional">Additional page</a>
+        <a href="/app/additional">Inventory Management</a>
       </ui-nav-menu>
       <Outlet />
     </AppProvider>
